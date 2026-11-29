@@ -50,29 +50,6 @@ page 50049 "AMC Item Forecast Plan. Card"
                     {
                         ApplicationArea = All;
                     }
-                    field(LowItemLevel; LowItemLevel)
-                    {
-                        Caption = 'Show Low Levels';
-                        ApplicationArea = All;
-
-                        trigger OnValidate()
-                        begin
-                            FilterLowItems;
-                            UpdateForecast();
-                            CurrPage.Update(false);
-                        end;
-                    }
-                    field(NoZeroForecast; NoZeroForecast)
-                    {
-                        Caption = 'Show No Zero Forecast';
-                        ApplicationArea = All;
-
-                        trigger OnValidate()
-                        begin
-                            UpdateForecast();
-                            CurrPage.Update(false);
-                        end;
-                    }
                 }
                 group(SetWeek)
                 {
@@ -405,19 +382,16 @@ page 50049 "AMC Item Forecast Plan. Card"
         }
     }
 
-    trigger OnAfterGetRecord()
-    begin
-        UpdateForecast();
-    end;
-
     trigger OnNewRecord(BelowxRec: Boolean)
     begin
         Rec.InitForecast();
     end;
 
     trigger OnOpenPage()
+    var
+        ForecastPlanningLine: Record "AMC Forecast Planning Line";
     begin
-        /* CurrMonth := DATE2DMY(WORKDATE(), 2);
+        CurrMonth := DATE2DMY(WORKDATE(), 2);
 
         FirstDayofCM := DMY2DATE(1, CurrMonth, Rec.Year);
         LastDayofCM := CALCDATE('<CM>', WORKDATE());
@@ -490,33 +464,31 @@ page 50049 "AMC Item Forecast Plan. Card"
 
             "FirstDayofCM4" := DMY2DATE(1, 9, Rec.Year - 1);
             "LastDayofCM4" := CALCDATE('<-1D>', "FirstDayofCM3");
-        END; */
+        END;
 
-        /* Rec.RESET();
-        Rec.SETRANGE("Forecast Code", SetForecastCode);
-        Rec.SETRANGE(Year, Rec.Year);
-        Rec.SETRANGE("Week No.", Rec."Week No.");
+        ForecastPlanningLine.RESET();
+        ForecastPlanningLine.SetRange("Forecast Planning No.", Rec."No.");
 
-        Rec.SETRANGE("Date Filter CM", FirstDayofCM, LastDayofCM);
+        ForecastPlanningLine.SETRANGE("Date Filter CM", FirstDayofCM, LastDayofCM);
         DateFilter_CM := StrSubstNo('%1..%2', FirstDayofCM, LastDayofCM);
 
-        Rec.SETRANGE("Date Filter CM-1M", "FirstDayofCM1", "LastDayofCM1");
+        ForecastPlanningLine.SETRANGE("Date Filter CM-1M", "FirstDayofCM1", "LastDayofCM1");
         DateFilter_CM_1M := StrSubstNo('%1..%2', FirstDayofCM1, LastDayofCM1);
 
-        Rec.SETRANGE("Date Filter CM-2M", "FirstDayofCM2", "LastDayofCM2");
+        ForecastPlanningLine.SETRANGE("Date Filter CM-2M", "FirstDayofCM2", "LastDayofCM2");
         DateFilter_CM_2M := StrSubstNo('%1..%2', FirstDayofCM2, LastDayofCM2);
 
-        Rec.SETRANGE("Date Filter CM-3M", "FirstDayofCM3", "LastDayofCM3");
+        ForecastPlanningLine.SETRANGE("Date Filter CM-3M", "FirstDayofCM3", "LastDayofCM3");
         DateFilter_CM_3M := StrSubstNo('%1..%2', FirstDayofCM3, LastDayofCM3);
 
-        Rec.SETRANGE("Date Filter CM-4M", "FirstDayofCM4", "LastDayofCM4");
+        ForecastPlanningLine.SETRANGE("Date Filter CM-4M", "FirstDayofCM4", "LastDayofCM4");
         DateFilter_CM_4M := StrSubstNo('%1..%2', FirstDayofCM4, LastDayofCM4);
 
-        Rec.SETRANGE("Date Filter 5M", "FirstDayofCM4", LastDayofCM);
-        DateFilter_5M := StrSubstNo('%1..%2', FirstDayofCM4, LastDayofCM);*/
+        ForecastPlanningLine.SETRANGE("Date Filter 5M", "FirstDayofCM4", LastDayofCM);
+        DateFilter_5M := StrSubstNo('%1..%2', FirstDayofCM4, LastDayofCM);
 
-        //IF Rec."Week No." > 1 THEN
-        //    Rec.SETRANGE("Prev. Forecast Filter", (Rec."Week No." - 1)); 
+        IF ForecastPlanningLine."Week No." > 1 THEN
+            ForecastPlanningLine.SETRANGE("Prev. Forecast Filter", (Rec."Week No." - 1));
     end;
 
     local procedure UpdateProdOrder(SetDoW: Boolean; Qty: Decimal;
@@ -580,92 +552,24 @@ page 50049 "AMC Item Forecast Plan. Card"
     end;
 
     local procedure UpdateForecast()
+    var
+        ForecastPlanningLine: Record "AMC Forecast Planning Line";
     begin
         Rec."Set Monday" := false;
-        /*SetWt := FALSE;
-        SetSr := FALSE;
-        SetCz := FALSE;
-        SetPt := FALSE;
-        SetSb := FALSE;
-        SetNi := FALSE;
+        Rec."Set Tuesday" := FALSE;
+        Rec."Set Wednesday" := FALSE;
+        Rec."Set Thursday" := FALSE;
+        Rec."Set Friday" := FALSE;
+        Rec."Set Saturday" := FALSE;
+        Rec."Set Sunday" := FALSE;
 
-        IF Rec.Year < 100 THEN
-            Rec.Year := 2000 + Rec.Year;
-
-        //RESET;
-        Rec.SETRANGE("Forecast Code", SetForecastCode);
-        Rec.SETRANGE(Year, Rec.Year);
-        Rec.SETRANGE("Week No.", Rec."Week No.");
+        ForecastPlanningLine.Reset();
+        ForecastPlanningLine.SetRange("Forecast Planning No.", Rec."No.");
         IF Rec."Week No." > 1 THEN
-            Rec.SETRANGE("Prev. Forecast Filter", (Rec."Week No." - 1));
-
-        SetDateFrom := DWY2DATE(1, Rec."Week No.", Rec.Year);
-        SetDateTo := DWY2DATE(7, Rec."Week No.", Rec.Year);
-
-        //IF RemainingForecast < 0 THEN
-        //  "Week Forecast Qty":="Week Forecast Qty" - RemainingForecast;
-
-        IF NoZeroForecast = TRUE THEN BEGIN
-            ItemRec.RESET();
-            ItemRec.SETRANGE("Replenishment System", ItemRec."Replenishment System"::"Prod. Order");
-            ItemRec.SETFILTER("AMC Production Forecast", '<>0');
-            IF ItemRec.FINDFIRST() THEN
-                Rec.SETFILTER("Week Forecast Qty", '<>0')
-            ELSE
-                Rec.SETRANGE("Week Forecast Qty");
-        END ELSE
-            Rec.SETRANGE("Week Forecast Qty");
-
-        ForecastPlanning.RESET();
-        ForecastPlanning.SETRANGE("Forecast Code", Rec."Forecast Code");
-        ForecastPlanning.SETRANGE(Year, Rec.Year);
-        ForecastPlanning.SETRANGE("Week No.", Rec."Week No.");
-        IF ForecastPlanning.FINDSet() THEN
-            REPEAT
-                IF ForecastPlanning."Set Monday" = TRUE THEN
-                    SetPn := TRUE;
-                IF ForecastPlanning."Set Tuesdy" = TRUE THEN
-                    SetWt := TRUE;
-                IF ForecastPlanning."Set Wednesday" = TRUE THEN
-                    SetSr := TRUE;
-                IF ForecastPlanning."Set Thursday" = TRUE THEN
-                    SetCz := TRUE;
-                IF ForecastPlanning."Set Friday" = TRUE THEN
-                    SetPt := TRUE;
-                IF ForecastPlanning."Set Saturday" = TRUE THEN
-                    SetSb := TRUE;
-                IF ForecastPlanning."Set Sunday" = TRUE THEN
-                    SetNi := TRUE;
-            UNTIL ForecastPlanning.NEXT() = 0; */
-    end;
-
-    local procedure FilterLowItems()
-    begin
-        /* IF LowItemLevel = TRUE THEN BEGIN
-            ItemRec.RESET();
-            ItemRec.SETRANGE("Replenishment System", ItemRec."Replenishment System"::"Prod. Order");
-            ItemRec.SETFILTER("Reorder Point", '<>0');
-            IF ItemRec.FINDSet() THEN
-                REPEAT
-                    ItemRec.CALCFIELDS("AMC Items on M.GL");
-                    IF ItemRec."AMC Items on M.GL" < ItemRec."Reorder Point" THEN
-                        IF Rec.GET(SetForecastCode, Rec.Year, Rec."Week No.", ItemRec."No.") THEN
-                            Rec.MARK(TRUE);
-                UNTIL ItemRec.NEXT() = 0;
-        END ELSE BEGIN
-            ItemRec.RESET();
-            IF Rec.FINDSet() THEN
-                REPEAT
-                    Rec.MARK(FALSE);
-                UNTIL Rec.NEXT() = 0;
-        END;
-
-        IF LowItemLevel THEN
-            Rec.MARKEDONLY(TRUE)
-        ELSE
-            Rec.MARKEDONLY(FALSE);
-
-        CurrPage.UPDATE(); */
+            ForecastPlanningLine.SETRANGE("Prev. Forecast Filter", Rec."Week No." - 1);
+        
+        if not ForecastPlanningLine.FindFirst() then
+            exit;
     end;
 
     local procedure InitProductDate()
@@ -727,11 +631,7 @@ page 50049 "AMC Item Forecast Plan. Card"
 
         ItemList: Page "Item List";
         ForecastPlanningList: Report "AMC Forecast Planning List";
-        RemainingForecast: Decimal;
-        NoZeroForecast: Boolean;
-        LowItemLevel: Boolean;
-        EntryNo: Integer;
-        SetDeleteLine: Boolean;
+
         ProdDate: array[7] of Date;
         ProdOrderNo: Code[20];
         RemainForec: Decimal;

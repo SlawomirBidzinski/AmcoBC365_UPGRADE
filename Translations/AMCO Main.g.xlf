@@ -3913,6 +3913,11 @@
           <note from="Developer" annotates="general" priority="2">%</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Week Forecast Qty - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="Page 2000664186 - Control 2645047193 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Low Level Items</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control LowItemLevel - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 2000664186 - Action 1002420131 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Print</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -5578,45 +5583,40 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control LowItemLevel - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 2365222500 - Control 2197681004 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Show No Zero Forecast</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control NoZeroForecast - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2365222500 - Control 3989972045 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Set Thursday</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetCz - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2365222500 - Control 2894088663 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Set Sunday</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetNi - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2365222500 - Control 4059358888 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Set Monday</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetPn - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2365222500 - Control 3459601746 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Page 2365222500 - Control 1013905501 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Set Friday</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetPt - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetFriday - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 2365222500 - Control 1616550789 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Page 2365222500 - Control 2816842822 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set Monday</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetMonday - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2365222500 - Control 1434085729 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Set Saturday</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetSb - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetSaturday - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 2365222500 - Control 3339509 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Set Wednesday</source>
+        <trans-unit id="Page 2365222500 - Control 1418969042 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set Sunday</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetSr - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetSunday - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 2365222500 - Control 2351269827 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Page 2365222500 - Control 237012122 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set Thursday</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetThursday - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2365222500 - Control 541776259 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Set Tuesday</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetWt - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetTuesday - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2365222500 - Control 1173258932 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set Wednesday</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control SetWednesday - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2365222500 - Control 3070043330 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Week</source>
