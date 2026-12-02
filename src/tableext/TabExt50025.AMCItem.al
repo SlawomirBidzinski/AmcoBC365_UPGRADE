@@ -153,7 +153,7 @@ tableextension 50025 "AMC Item" extends Item
                                                                               "Serial No." = field("Serial No. Filter"),
                                                                               "Location Code" = const('M.GL'),
                                                                               "Remaining Quantity" = filter(<> 0)));
-            Caption = 'Items on M.GL'; //TODO 'Zapasy M.GL';
+            Caption = 'Items on M.GL';
             DecimalPlaces = 0 : 3;
             FieldClass = FlowField;
 

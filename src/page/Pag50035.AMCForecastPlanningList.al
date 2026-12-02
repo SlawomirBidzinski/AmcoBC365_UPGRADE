@@ -4,6 +4,7 @@ page 50035 "AMC Forecast Planning List"
     Caption = 'Forecast Planning List';
     PageType = List;
     SourceTable = "AMC Forecast Planning Header";
+    SourceTableView = sorting(Year, "Week No.");
     UsageCategory = Lists;
     Editable = false;
     CardPageId = "AMC Item Forecast Plan. Card";

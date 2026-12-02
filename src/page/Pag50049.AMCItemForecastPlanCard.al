@@ -161,40 +161,6 @@ page 50049 "AMC Item Forecast Plan. Card"
                 }
 
             }
-
-            part("AMC Forecast Planning Subpage"; "AMC Forecast Planning Subpage")
-            {
-                Caption = 'Items';
-                SubPageLink = "Forecast Planning No." = field("No.");
-                ApplicationArea = All;
-            }
-            /* group(Stats)
-            {
-                Caption = 'Cust. Sales Statistics';
-                part("AMC Customer Sales Statistics"; "AMC Customer Sales Statistics")
-                {
-                    ApplicationArea = All;
-                    Caption = 'Customer Sales Statistics';
-
-                    SubPageLink = "AMC Item Filter" = FIELD("Item No."),
-                              "AMC Date Filter CM" = FIELD("Date Filter CM"),
-                              "AMC Date Filter CM-1M" = FIELD("Date Filter CM-1M"),
-                              "AMC Date Filter CM-2M" = FIELD("Date Filter CM-2M"),
-                              "AMC Date Filter CM-3M" = FIELD("Date Filter CM-3M"),
-                              "AMC Date Filter CM-4M" = FIELD("Date Filter CM-4M"),
-                              "AMC Date Filter 5M" = FIELD("Date Filter 5M");
-                }
-            } */
-            /* group(OrderLine)
-            {
-                Caption = 'Sales Orders';
-                part("AMC Sales Order Line"; "AMC Sales Order Line")
-                {
-                    ApplicationArea = All;
-                    SubPageLink = Type = CONST(Item), "No." = FIELD("Item No."), "Document Type" = CONST(Order);
-                }
-            } */
-
             group(Filters)
             {
                 Caption = 'Filters';
@@ -235,6 +201,33 @@ page 50049 "AMC Item Forecast Plan. Card"
                     ApplicationArea = All;
                     Editable = false;
                 }
+            }
+
+            part("AMC Forecast Planning Subpage"; "AMC Forecast Planning Subpage")
+            {
+                Caption = 'Items';
+                SubPageLink = "Forecast Planning No." = field("No.");
+                ApplicationArea = All;
+            }
+            part("AMC Customer Sales Statistics"; "AMC Customer Sales Statistics")
+            {
+                ApplicationArea = All;
+                Caption = 'Customer Sales Statistics';
+                Provider = "AMC Forecast Planning Subpage";
+                SubPageLink = "AMC Item Filter" = FIELD("Item No."),
+                              "AMC Date Filter CM" = FIELD("Date Filter CM"),
+                              "AMC Date Filter CM-1M" = FIELD("Date Filter CM-1M"),
+                              "AMC Date Filter CM-2M" = FIELD("Date Filter CM-2M"),
+                              "AMC Date Filter CM-3M" = FIELD("Date Filter CM-3M"),
+                              "AMC Date Filter CM-4M" = FIELD("Date Filter CM-4M"),
+                              "AMC Date Filter 5M" = FIELD("Date Filter 5M");
+            }
+            part("AMC Sales Order Line"; "AMC Sales Order Line")
+            {
+                ApplicationArea = All;
+                Caption = 'Sales Orders';
+                Provider = "AMC Forecast Planning Subpage";
+                SubPageLink = Type = CONST(Item), "No." = FIELD("Item No."), "Document Type" = CONST(Order);
             }
         }
     }
@@ -390,79 +383,85 @@ page 50049 "AMC Item Forecast Plan. Card"
     trigger OnOpenPage()
     var
         ForecastPlanningLine: Record "AMC Forecast Planning Line";
+        CurrMonth: Integer;
+        CurrYear: Integer;
     begin
         CurrMonth := DATE2DMY(WORKDATE(), 2);
+        if Rec.Year <> 0 then
+            CurrYear := Rec.Year
+        else
+            CurrYear := Date2DMY(WorkDate(), 3);
 
-        FirstDayofCM := DMY2DATE(1, CurrMonth, Rec.Year);
+        FirstDayofCM := DMY2DATE(1, CurrMonth, CurrYear);
         LastDayofCM := CALCDATE('<CM>', WORKDATE());
 
         IF CurrMonth >= 5 THEN BEGIN
-            "FirstDayofCM1" := DMY2DATE(1, CurrMonth - 1, Rec.Year);
+            "FirstDayofCM1" := DMY2DATE(1, CurrMonth - 1, CurrYear);
             "LastDayofCM1" := CALCDATE('<-1D>', FirstDayofCM);
 
-            "FirstDayofCM2" := DMY2DATE(1, CurrMonth - 2, Rec.Year);
+            "FirstDayofCM2" := DMY2DATE(1, CurrMonth - 2, CurrYear);
             "LastDayofCM2" := CALCDATE('<-1D>', "FirstDayofCM1");
 
-            "FirstDayofCM3" := DMY2DATE(1, CurrMonth - 3, Rec.Year);
+            "FirstDayofCM3" := DMY2DATE(1, CurrMonth - 3, CurrYear);
             "LastDayofCM3" := CALCDATE('<-1D>', "FirstDayofCM2");
 
-            "FirstDayofCM4" := DMY2DATE(1, CurrMonth - 4, Rec.Year);
+            "FirstDayofCM4" := DMY2DATE(1, CurrMonth - 4, CurrYear);
             "LastDayofCM4" := CALCDATE('<-1D>', "FirstDayofCM3");
         END;
 
         IF CurrMonth = 4 THEN BEGIN
-            "FirstDayofCM1" := DMY2DATE(1, CurrMonth - 1, Rec.Year);
+            "FirstDayofCM1" := DMY2DATE(1, CurrMonth - 1, CurrYear);
             "LastDayofCM1" := CALCDATE('<-1D>', FirstDayofCM);
 
-            "FirstDayofCM2" := DMY2DATE(1, CurrMonth - 2, Rec.Year);
+            "FirstDayofCM2" := DMY2DATE(1, CurrMonth - 2, CurrYear);
             "LastDayofCM2" := CALCDATE('<-1D>', "FirstDayofCM1");
 
-            "FirstDayofCM3" := DMY2DATE(1, CurrMonth - 3, Rec.Year);
+            "FirstDayofCM3" := DMY2DATE(1, CurrMonth - 3, CurrYear);
             "LastDayofCM3" := CALCDATE('<-1D>', "FirstDayofCM2");
 
-            "FirstDayofCM4" := DMY2DATE(1, 12, Rec.Year - 1);
+            "FirstDayofCM4" := DMY2DATE(1, 12, CurrYear - 1);
             "LastDayofCM4" := CALCDATE('<-1D>', "FirstDayofCM3");
         END;
 
         IF CurrMonth = 3 THEN BEGIN
-            "FirstDayofCM1" := DMY2DATE(1, CurrMonth - 1, Rec.Year);
+            "FirstDayofCM1" := DMY2DATE(1, CurrMonth - 1, CurrYear);
             "LastDayofCM1" := CALCDATE('<-1D>', FirstDayofCM);
 
-            "FirstDayofCM2" := DMY2DATE(1, CurrMonth - 2, Rec.Year);
+            "FirstDayofCM2" := DMY2DATE(1, CurrMonth - 2, CurrYear);
             "LastDayofCM2" := CALCDATE('<-1D>', "FirstDayofCM1");
 
-            "FirstDayofCM3" := DMY2DATE(1, 12, Rec.Year - 1);
+            "FirstDayofCM3" := DMY2DATE(1, 12, CurrYear - 1);
             "LastDayofCM3" := CALCDATE('<-1D>', "FirstDayofCM2");
 
-            "FirstDayofCM4" := DMY2DATE(1, 11, Rec.Year - 1);
+            "FirstDayofCM4" := DMY2DATE(1, 11, CurrYear - 1);
             "LastDayofCM4" := CALCDATE('<-1D>', "FirstDayofCM3");
         END;
 
         IF CurrMonth = 2 THEN BEGIN
-            "FirstDayofCM1" := DMY2DATE(1, CurrMonth - 1, Rec.Year);
+            "FirstDayofCM1" := DMY2DATE(1, CurrMonth - 1, CurrYear);
             "LastDayofCM1" := CALCDATE('<-1D>', FirstDayofCM);
 
-            "FirstDayofCM2" := DMY2DATE(1, 12, Rec.Year - 1);
+            "FirstDayofCM2" := DMY2DATE(1, 12, CurrYear - 1);
             "LastDayofCM2" := CALCDATE('<-1D>', "FirstDayofCM1");
 
-            "FirstDayofCM3" := DMY2DATE(1, 11, Rec.Year - 1);
+            "FirstDayofCM3" := DMY2DATE(1, 11, CurrYear - 1);
             "LastDayofCM3" := CALCDATE('<-1D>', "FirstDayofCM2");
 
-            "FirstDayofCM4" := DMY2DATE(1, 10, Rec.Year - 1);
+            "FirstDayofCM4" := DMY2DATE(1, 10, CurrYear - 1);
             "LastDayofCM4" := CALCDATE('<-1D>', "FirstDayofCM3");
         END;
 
         IF CurrMonth = 1 THEN BEGIN
-            "FirstDayofCM1" := DMY2DATE(1, 12, Rec.Year - 1);
+            "FirstDayofCM1" := DMY2DATE(1, 12, CurrYear - 1);
             "LastDayofCM1" := CALCDATE('<-1D>', FirstDayofCM);
 
-            "FirstDayofCM2" := DMY2DATE(1, 11, Rec.Year - 1);
+            "FirstDayofCM2" := DMY2DATE(1, 11, CurrYear - 1);
             "LastDayofCM2" := CALCDATE('<-1D>', "FirstDayofCM1");
 
-            "FirstDayofCM3" := DMY2DATE(1, 10, Rec.Year - 1);
+            "FirstDayofCM3" := DMY2DATE(1, 10, CurrYear - 1);
             "LastDayofCM3" := CALCDATE('<-1D>', "FirstDayofCM2");
 
-            "FirstDayofCM4" := DMY2DATE(1, 9, Rec.Year - 1);
+            "FirstDayofCM4" := DMY2DATE(1, 9, CurrYear - 1);
             "LastDayofCM4" := CALCDATE('<-1D>', "FirstDayofCM3");
         END;
 
@@ -567,7 +566,7 @@ page 50049 "AMC Item Forecast Plan. Card"
         ForecastPlanningLine.SetRange("Forecast Planning No.", Rec."No.");
         IF Rec."Week No." > 1 THEN
             ForecastPlanningLine.SETRANGE("Prev. Forecast Filter", Rec."Week No." - 1);
-        
+
         if not ForecastPlanningLine.FindFirst() then
             exit;
     end;
@@ -646,7 +645,6 @@ page 50049 "AMC Item Forecast Plan. Card"
         LastDayofCM2: Date;
         LastDayofCM3: Date;
         LastDayofCM4: Date;
-        CurrMonth: Integer;
         SetLotQty: Decimal;
         SetMinimStock: Decimal;
         SetMaximStok: Decimal;

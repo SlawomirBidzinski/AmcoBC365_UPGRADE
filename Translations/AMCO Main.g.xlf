@@ -418,6 +418,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table AMC Forecast Planning Line - Field Item No. - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1638811865 - Field 3970522449 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Items on M.GL</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Forecast Planning Line - Field Items on M.GL - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1638811865 - Field 2161572060 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Kod Lokalizacji</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -3768,155 +3773,25 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 1042015049 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Alergeny field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Alergeny - Property ToolTip</note>
+        <trans-unit id="Page 2000664186 - Control 284195533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filters</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Filters - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 411531942 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Podst. jednostka miary field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Base Unit of Measure - Property ToolTip</note>
+        <trans-unit id="Page 2000664186 - Control 2645047193 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Low Levels</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control LowItemLevel - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 866398198 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Forecast Remarks field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Forecast Remarks - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 2850047899 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Prognoza Pt field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Friday - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 2105307182 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Zapasy field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Inventory - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 3187480636 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Zapasy / Magazyn field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Inventory / Location - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 903015998 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Inventory &lt;&gt; K.J. field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Inventory &lt;&gt; M.KJ - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 2842094365 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Nazwa Zapasu field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Item Description - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 568743302 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Kod Zapasu field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Item No. - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 2161572060 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Kod Lokalizacji field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Location Code - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 4274209627 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Max Stock Item field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Max Stock Item - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 3612571044 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Prognoza Pn field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Monday - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 3528210575 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Nie Drukuj na Prognozie field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control No Print Forecat Item - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 1818562394 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Jednostka miary opakowania field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Pack Unit of Measure - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 3883741812 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Ilość Poprzedniej Prognozy field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Prev. Forecast Qty - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 1423976409 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Stan bezpieczny wyrobu field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Product Safety Stock - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 1211261581 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the BOM Produkcyjny field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Production BOM - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 3680390400 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Szarża produkcji field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Production Lot - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 1356858446 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Planowana Il. Zl. Prod field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Production Order Forecast Qty - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 1351274258 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Zatwierdzona Il. Zl. Prod field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Production Order Release Qty. - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 3345871191 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Poziom Ponownego Zamówienia field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Reorder Point - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 3032621187 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Zasady Ponownego Zamówienia field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Reorder Policy - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 1141850366 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Ilość Ponownego zamówienia field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Reorder Quantity - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 3693365919 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Prognoza Sb field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Saturday - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 2643887984 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Prognoza Ni field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Sunday - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 2259593336 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Prognoza Cz field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Thursday - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 4237472533 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Prognoza Wt field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Tuesday - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 2039729766 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Prognoza Śr field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Wednesday - Property ToolTip</note>
+        <trans-unit id="Page 2000664186 - Control 2197681004 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show No Zero Forecast</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control NoZeroForecast - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2000664186 - Control 2693637933 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the value of the Ilość Prognozy Tygodniowa field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control Week Forecast Qty - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2000664186 - Control 2645047193 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Low Level Items</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Forecast Planning Subpage - Control LowItemLevel - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2000664186 - Action 1002420131 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Print</source>
@@ -5533,10 +5408,20 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - NamedType Text_010</note>
         </trans-unit>
+        <trans-unit id="Page 2365222500 - Control 2069624082 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Sales Statistics</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control AMC Customer Sales Statistics - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 2365222500 - Control 2000664186 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Items</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control AMC Forecast Planning Subpage - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2365222500 - Control 2004893713 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Orders</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control AMC Sales Order Line - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2365222500 - Control 284195533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Filters</source>
@@ -5577,11 +5462,6 @@
           <source>General</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control General - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2365222500 - Control 2645047193 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Show Low Levels</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Forecast Plan. Card - Control LowItemLevel - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2365222500 - Control 1013905501 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Set Friday</source>

@@ -21,11 +21,6 @@ table 50056 "AMC Forecast Planning Header"
         {
             Caption = 'Kod Prognozy';
             TableRelation = "Production Forecast Name";
-
-            trigger OnValidate()
-            begin
-                CheckForecastExists();
-            end;
         }
         field(3; Year; Integer)
         {
@@ -77,58 +72,45 @@ table 50056 "AMC Forecast Planning Header"
         field(101; "Total Monday"; Decimal)
         {
             FieldClass = FlowField;
-            CalcFormula = sum("AMC Forecast Planning Line".Monday where("Forecast Planning No." = field("No."),
-                                                                Monday = filter(<> 0)));
+            CalcFormula = sum("AMC Forecast Planning Line".Monday where("Forecast Planning No." = field("No.")));
             Caption = 'Razem Pn';
 
         }
         field(102; "Total Tuesdey"; Decimal)
         {
             FieldClass = FlowField;
-            CalcFormula = sum("AMC Forecast Planning Line".Tuesday where("Forecast Planning No." = field("No."),
-                                                                 Tuesday = filter(<> 0)));
+            CalcFormula = sum("AMC Forecast Planning Line".Tuesday where("Forecast Planning No." = field("No.")));
             Caption = 'Razem Wt';
-
         }
         field(103; "Total Wednesday"; Decimal)
         {
             FieldClass = FlowField;
-            CalcFormula = sum("AMC Forecast Planning Line".Wednesday where("Forecast Planning No." = field("No."),
-                                                                   Wednesday = filter(<> 0)));
+            CalcFormula = sum("AMC Forecast Planning Line".Wednesday where("Forecast Planning No." = field("No.")));
             Caption = 'Razem Śr';
-
         }
         field(104; "Total Thursday"; Decimal)
         {
             FieldClass = FlowField;
-            CalcFormula = sum("AMC Forecast Planning Line".Thursday where("Forecast Planning No." = field("No."),
-                                                                  Thursday = filter(<> 0)));
+            CalcFormula = sum("AMC Forecast Planning Line".Thursday where("Forecast Planning No." = field("No.")));
             Caption = 'Razem Cz';
-
         }
         field(105; "Total Friday"; Decimal)
         {
             FieldClass = FlowField;
-            CalcFormula = sum("AMC Forecast Planning Line".Friday where("Forecast Planning No." = field("No."),
-                                                                Friday = filter(<> 0)));
+            CalcFormula = sum("AMC Forecast Planning Line".Friday where("Forecast Planning No." = field("No.")));
             Caption = 'Razem Pt';
-
         }
         field(106; "Total Saturday"; Decimal)
         {
             FieldClass = FlowField;
-            CalcFormula = sum("AMC Forecast Planning Line".Saturday where("Forecast Planning No." = field("No."),
-                                                                  Saturday = filter(<> 0)));
+            CalcFormula = sum("AMC Forecast Planning Line".Saturday where("Forecast Planning No." = field("No.")));
             Caption = 'Razem Sb';
-
         }
         field(107; "Total Sunday"; Decimal)
         {
             FieldClass = FlowField;
-            CalcFormula = sum("AMC Forecast Planning Line".Sunday where("Forecast Planning No." = field("No."),
-                                                                Sunday = filter(<> 0)));
+            CalcFormula = sum("AMC Forecast Planning Line".Sunday where("Forecast Planning No." = field("No.")));
             Caption = 'Razem Ni';
-
         }
         field(111; "Set Monday"; Boolean)
         {
@@ -165,6 +147,7 @@ table 50056 "AMC Forecast Planning Header"
         {
             Clustered = true;
         }
+        key(YW; Year, "Week No.") { }
     }
 
     local procedure TestNoSeries()
@@ -188,7 +171,6 @@ table 50056 "AMC Forecast Planning Header"
             exit;
 
         ForecastPlanningHdr.Reset();
-        ForecastPlanningHdr.SetRange("Forecast Code", "Forecast Code");
         ForecastPlanningHdr.SetRange(Year, Year);
         ForecastPlanningHdr.SetRange("Week No.", "Week No.");
         ForecastPlanningHdr.SetFilter("No.", '<>%1', "No.");

@@ -2,8 +2,6 @@ table 50041 "AMC Forecast Planning Line"
 {
     Caption = 'Forecast Planning Line';
     DataClassification = CustomerContent;
-    DrillDownPageId = "AMC Forecast Planning List";
-    LookupPageId = "AMC Forecast Planning List";
 
     fields
     {
@@ -122,7 +120,6 @@ table 50041 "AMC Forecast Planning Line"
             Caption = 'Poziom Ponownego Zamówienia';
             DecimalPlaces = 0 : 3;
             Editable = false;
-
         }
         field(15; "Reorder Quantity"; Decimal)
         {
@@ -132,7 +129,6 @@ table 50041 "AMC Forecast Planning Line"
             Caption = 'Ilość Ponownego zamówienia';
             DecimalPlaces = 0 : 3;
             Editable = false;
-
         }
         field(16; "Reorder Policy"; Enum "Reordering Policy")
         {
@@ -147,28 +143,24 @@ table 50041 "AMC Forecast Planning Line"
             CalcFormula = lookup(Item."Production BOM No." where("No." = field("Item No.")));
             Caption = 'BOM Produkcyjny';
             Editable = false;
-
         }
         field(18; "Production Lot"; Decimal)
         {
             FieldClass = FlowField;
             CalcFormula = lookup(Item."AMC Production Lot" where("No." = field("Item No.")));
             Caption = 'Szarża produkcji';
-
         }
         field(19; "Product Safety Stock"; Decimal)
         {
             FieldClass = FlowField;
             CalcFormula = lookup(Item."AMC Product Safety Stock" where("No." = field("Item No.")));
             Caption = 'Stan bezpieczny wyrobu';
-
         }
         field(20; "Max Stock Item"; Decimal)
         {
             FieldClass = FlowField;
             CalcFormula = lookup(Item."AMC Max Item Stock" where("No." = field("Item No.")));
             Caption = 'Max Stock Item';
-
         }
         field(21; "Week Forecast Qty"; Decimal)
         {
@@ -252,6 +244,15 @@ table 50041 "AMC Forecast Planning Line"
             begin
                 CalcForecast();
             end;
+        }
+        field(29; "Items on M.GL"; Decimal)
+        {
+            CalcFormula = sum("Item Ledger Entry"."Remaining Quantity" where("Item No." = field("Item No."),
+                                                                              "Location Code" = const('M.GL')));
+            Caption = 'Items on M.GL';
+            DecimalPlaces = 0 : 3;
+            FieldClass = FlowField;
+
         }
         field(50; Inventory; Decimal)
         {
