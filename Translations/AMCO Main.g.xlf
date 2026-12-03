@@ -2768,15 +2768,25 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit AMC Item Calculation - NamedType Text_201a</note>
         </trans-unit>
-        <trans-unit id="Codeunit 2810215439 - Method 2759010774 - NamedType 3875444176" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Failed to print label. Response: %1</source>
+        <trans-unit id="Codeunit 2810215439 - Method 1311707251 - NamedType 1812845798" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No AMC Label with a Label File Path was found. Set up at least one label first.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit AMC NiceLabel Mgmt. - Method PrintItemLabel - NamedType ResponseErrLbl</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit AMC NiceLabel Mgmt. - Method PrintSampleLabel - NamedType NoLabelErr</note>
         </trans-unit>
-        <trans-unit id="Codeunit 2810215439 - Method 2759010774 - NamedType 1471531019" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Could not connect to the NiceLabel integration service.</source>
+        <trans-unit id="Codeunit 2810215439 - Method 1311707251 - NamedType 1556380518" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sample label was sent to printer %1 using label file %2.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit AMC NiceLabel Mgmt. - Method PrintItemLabel - NamedType ConnectionErrLbl</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit AMC NiceLabel Mgmt. - Method PrintSampleLabel - NamedType SuccessMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2810215439 - Method 2912099296 - NamedType 3875444176" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Failed to print label. Status: %1. Response: %2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit AMC NiceLabel Mgmt. - Method SendPrintRequest - NamedType ResponseErrLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2810215439 - Method 2912099296 - NamedType 1471531019" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Could not connect to the NiceLabel integration service at %1.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit AMC NiceLabel Mgmt. - Method SendPrintRequest - NamedType ConnectionErrLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 1018368820 - Method 732069500 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
           <source>Do you want change the %1 of the current record?</source>

@@ -208,6 +208,7 @@ page 50049 "AMC Item Forecast Plan. Card"
                 Caption = 'Items';
                 SubPageLink = "Forecast Planning No." = field("No.");
                 ApplicationArea = All;
+                UpdatePropagation = Both;
             }
             part("AMC Customer Sales Statistics"; "AMC Customer Sales Statistics")
             {
