@@ -40,7 +40,7 @@ codeunit 50013 "AMC NiceLabel Mgmt."
         JsonBody: Text;
         ResponseText: Text;
         ResponseErrLbl: Label 'Failed to print label. Status: %1. Response: %2';
-        ConnectionErrLbl: Label 'Could not connect to the NiceLabel integration service at %1.';
+        ConnectionErrLbl: Label 'Could not connect to the NiceLabel integration service at %1. Details: %2';
     begin
         SalesSetup.Get();
         SalesSetup.TestField("AMC NiceLabel API Url");
@@ -56,7 +56,7 @@ codeunit 50013 "AMC NiceLabel Mgmt."
         JsonObject.Add('ItemDesc', ItemDescription);
         JsonObject.WriteTo(JsonBody);
 
-        Content.WriteFrom(JsonBody);                 // was missing: the body was never sent
+        Content.WriteFrom(JsonBody);                 
         Content.GetHeaders(ContentHeaders);
         if ContentHeaders.Contains('Content-Type') then
             ContentHeaders.Remove('Content-Type');
@@ -65,7 +65,7 @@ codeunit 50013 "AMC NiceLabel Mgmt."
         Client.Timeout(30000);
 
         if not Client.Post(SalesSetup."AMC NiceLabel API Url", Content, ResponseMessage) then
-            Error(ConnectionErrLbl, SalesSetup."AMC NiceLabel API Url");
+            Error(ConnectionErrLbl, SalesSetup."AMC NiceLabel API Url", GetLastErrorText());
 
         ResponseMessage.Content.ReadAs(ResponseText);
         if not ResponseMessage.IsSuccessStatusCode() then

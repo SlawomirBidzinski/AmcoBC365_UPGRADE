@@ -201,21 +201,12 @@ pageextension 50029 "AMC Sales Order Subform" extends "Sales Order Subform"
         SalesLine: Record "Sales Line";
         Location: Record Location;
         QestLine: Text;
-        QtyLines: Integer;
         Text_loc: Label 'Czy wygenerowac w liniach nr partii próbek?';
     begin
         SalesHeader.GET(SalesHeader."Document Type"::Order, Rec."Document No.");
 
         QestLine := STRSUBSTNO(Text_loc);
         IF CONFIRM(QestLine, FALSE) THEN BEGIN
-
-            SalesLine.RESET;
-            SalesLine.SETRANGE(SalesLine."Document No.", Rec."Document No.");
-            SalesLine.SETRANGE("Document Type", SalesLine."Document Type"::Order);
-            SalesLine.SETRANGE(Type, SalesLine.Type::Item);
-            SalesLine.SETFILTER("AMC Lot No to Create", '<>%1', '');
-            QtyLines := SalesLine.COUNT;
-
             SalesLine.RESET;
             SalesLine.SETRANGE(SalesLine."Document No.", Rec."Document No.");
             SalesLine.SETRANGE("Document Type", SalesLine."Document Type"::Order);

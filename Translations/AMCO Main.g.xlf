@@ -2784,7 +2784,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit AMC NiceLabel Mgmt. - Method SendPrintRequest - NamedType ResponseErrLbl</note>
         </trans-unit>
         <trans-unit id="Codeunit 2810215439 - Method 2912099296 - NamedType 1471531019" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Could not connect to the NiceLabel integration service at %1.</source>
+          <source>Could not connect to the NiceLabel integration service at %1. Details: %2</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit AMC NiceLabel Mgmt. - Method SendPrintRequest - NamedType ConnectionErrLbl</note>
         </trans-unit>
@@ -10057,6 +10057,11 @@
           <source> </source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Item Card - Control AMC Production Lot - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4140873756 - Action 1756872827 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4178721393">
+          <source>Print Nice Label</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Item List - Action AMCPrintNiceLabel - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 1123802410 - Action 3884290074 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
           <source>Item Calculation</source>
