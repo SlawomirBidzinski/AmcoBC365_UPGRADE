@@ -9263,6 +9263,21 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Update Item Date - Property Caption</note>
         </trans-unit>
+        <trans-unit id="PageExtension 3927865597 - Action 907397012 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1692605088">
+          <source>Lot No. Information</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Bin Content - Action LotNoinfo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1795990484 - Action 907397012 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4254209057">
+          <source>Lot No. Information</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Bin Contents - Action LotNoinfo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 928010726 - Action 907397012 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1971558487">
+          <source>Lot No. Information</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Bin Contents List - Action LotNoinfo - Property Caption</note>
+        </trans-unit>
         <trans-unit id="PageExtension 3241821403 - Control 2454647400 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2965669802">
           <source>Notes</source>
           <note from="Developer" annotates="general" priority="2"></note>
