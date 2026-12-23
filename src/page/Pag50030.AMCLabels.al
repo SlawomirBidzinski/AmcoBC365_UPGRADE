@@ -5,7 +5,7 @@ page 50030 "AMC Labels"
     PageType = List;
     SourceTable = "AMC Label";
     UsageCategory = Administration;
-    
+
     layout
     {
         area(Content)
@@ -19,6 +19,10 @@ page 50030 "AMC Labels"
                 field(Description; Rec.Description)
                 {
                     ToolTip = 'Specifies the value of the Description field.', Comment = '%';
+                }
+                field("Description 2"; Rec."Description 2")
+                {
+                    ApplicationArea = All;
                 }
                 field("Label File Path"; Rec."Label File Path")
                 {

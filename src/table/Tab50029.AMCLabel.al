@@ -19,6 +19,10 @@ table 50029 "AMC Label"
         {
             Caption = 'Label File Path';
         }
+        field(4; "Description 2"; Text[50])
+        {
+            Caption = 'Description 2';
+        }
     }
 
     keys
