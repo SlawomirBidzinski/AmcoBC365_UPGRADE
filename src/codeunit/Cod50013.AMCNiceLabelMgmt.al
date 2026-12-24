@@ -95,6 +95,11 @@ codeunit 50013 "AMC NiceLabel Mgmt."
         JsonObject.Add('EDim1KOLOR', GetItemDimension(Item."No.", 'KOLOR', 1));
         JsonObject.Add('EDim1NACL', GetItemDimension(Item."No.", 'NACL', 1));
         JsonObject.Add('EDim1OPAKOWANIE', GetItemDimension(Item."No.", 'OPAKOWANIE', 1));
+        //JsonObject.Add('Ean2', Ean2);
+        //JsonObject.Add('Ean6', Ean6);
+        //JsonObject.Add('Masa', Masa);
+        //JsonObject.Add('SKLAD', Sklad);
+        //Nice LabelJsonObject.Add('ProdDate', ProdDate);
         JsonObject.WriteTo(JsonBody);
 
         Content.WriteFrom(JsonBody);
