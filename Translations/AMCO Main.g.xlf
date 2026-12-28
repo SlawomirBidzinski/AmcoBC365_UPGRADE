@@ -2994,7 +2994,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Customer Sales Statistics - Control Statistics - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 455260600 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>AMC Dimension Value Transl.</source>
+          <source>Dimension Value Transl.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Property Caption</note>
         </trans-unit>

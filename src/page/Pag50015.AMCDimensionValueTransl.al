@@ -1,7 +1,7 @@
 page 50015 "AMC Dimension Value Transl."
 {
     ApplicationArea = All;
-    Caption = 'AMC Dimension Value Transl.';
+    Caption = 'Dimension Value Transl.';
     PageType = List;
     SourceTable = "AMC Dimension Value Transl.";
     UsageCategory = Administration;

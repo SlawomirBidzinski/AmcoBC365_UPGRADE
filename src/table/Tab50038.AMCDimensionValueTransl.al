@@ -10,25 +10,17 @@ table 50038 "AMC Dimension Value Transl."
         {
             Caption = 'Dimension Code';
             NotBlank = true;
-            TableRelation = if (Type = const(DimValTranslation)) Dimension.Code
-            else
-            if (Type = const(ExtDimVal)) "AMC Dimension Value Transl."."Dimension Code" where(Type = const(ExtDim),
-                                                                                                                  "Language ID" = const(0))
-            else if (Type = const(ExtDimValTranslation)) "AMC Dimension Value Transl."."Dimension Code" where(Type = const(ExtDim),
-                                                                                                                                                                                                                   "Language ID" = const(0));
+            TableRelation = Dimension;
         }
         field(2; "Dimension Value Code"; Code[20])
         {
             Caption = 'Dimension Value Code';
-            TableRelation = if (Type = const(DimValTranslation)) "Dimension Value".Code where("Dimension Code" = field("Dimension Code"))
-            else if (Type = const(ExtDimValTranslation)) "AMC Dimension Value Transl."."Dimension Value Code" where(Type = const(ExtDimVal),
-                                                                                                                                   "Language ID" = const(0),
-                                                                                                                                   "Dimension Code" = field("Dimension Code"));
+            TableRelation = "Dimension Value".Code where("Dimension Code" = field("Dimension Code"));  
         }
         field(3; "Language ID"; Integer)
         {
             Caption = 'Language ID';
-            TableRelation = if (Type = filter(DimValTranslation | ExtDimValTranslation)) "Windows Language";
+            TableRelation = "Windows Language";
         }
         field(5; "Printer Text 1"; Text[250])
         {
