@@ -2993,6 +2993,51 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Customer Sales Statistics - Control Statistics - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 455260600 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AMC Dimension Value Transl.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 455260600 - Control 2623957639 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Dimension Code field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Dimension Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 455260600 - Control 2277534386 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Dimension Value Code field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Dimension Value Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 455260600 - Control 450009889 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Language ID field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Language ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 455260600 - Control 696461927 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Language Name field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Language Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 455260600 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Name field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 455260600 - Control 3509976806 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Printer Text field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Printer Text 1 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 455260600 - Control 1596886955 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Tekst dla drukarki 2 field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Printer Text 2 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 455260600 - Control 1878130204 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Type field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Type - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="Page 110372815 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Discount Corr. Inv. List</source>
           <note from="Developer" annotates="general" priority="2"></note>
