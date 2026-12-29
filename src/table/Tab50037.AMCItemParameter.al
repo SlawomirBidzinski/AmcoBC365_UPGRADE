@@ -52,9 +52,5 @@ table 50037 "AMC Item Parameter"
             Clustered = true;
         }
     }
-
-    fieldgroups
-    {
-    }
 }
 

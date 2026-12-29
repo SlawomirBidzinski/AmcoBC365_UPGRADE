@@ -25,11 +25,11 @@ page 50034 "AMC Item Parameters"
                 }
                 field("Dimension Text 1"; Rec."Text 1")
                 {
-                    ToolTip = 'Specifies the value of the Dimension Text 1 field.';
+                    ApplicationArea = All;
                 }
                 field("Dimension Text 2"; Rec."Text 2")
                 {
-                    ToolTip = 'Specifies the value of the Dimension Text 2 field.';
+                    ApplicationArea = All;
                 }
             }
         }

@@ -40,30 +40,14 @@ codeunit 50013 "AMC NiceLabel Mgmt."
         JsonObject.Add('ItemDesc', Item.Description);
         JsonObject.Add('LabelDesc', Label.Description);
         JsonObject.Add('LabelDesc2', Label."Description 2");
-        //JsonObject.Add('LineDescription', LineDescription);
-        //JsonObject.Add('LotExpDate', LotExpDate);
-        //JsonObject.Add('LotNo', LotNo);
         JsonObject.Add('PKWiU', Item."ITI PKWiU");
-        //JsonObject.Add('QtyOnPallet', QtyOnPallet);
-        //JsonObject.Add('Uom', Uom);
-        //JsonObject.Add('UomFactor', UomFactor);
-        //JsonObject.Add('VariantCode', VariantCode);
-        //JsonObject.Add('VendorItemNo', VendorItemNo);
         JsonObject.Add('ItemPackUom', Item."AMC Pack Unit of Measure");
-        //JsonObject.Add('ItemShelfNo', ItemShelfNo);
-        //JsonObject.Add('ItemUom', ItemUom);
         JsonObject.Add('EDim2SMAK_ZAPACH', GetItemDimension(Item."No.", 'SMAK_ZAPACH', 2));
         JsonObject.Add('EDim2SWIADECTWO', GetItemDimension(Item."No.", 'SWIADECTWO', 2));
         JsonObject.Add('EDim2TEKSTURA', GetItemDimension(Item."No.", 'TEKSTURA', 2));
         JsonObject.Add('EDim2WILGOTNOSC', GetItemDimension(Item."No.", 'WILGOTNOSC', 2));
-        //JsonObject.Add('ExpDate', ExpDate);
-        //JsonObject.Add('ExpLotNo', ExpLotNo);
         JsonObject.Add('ItemBaseUom', Item."Base Unit of Measure");
-        //JsonObject.Add('ItemDesc_ENG', ItemDesc_ENG);
         JsonObject.Add('ItemDesc2', Item."Description 2");
-        //JsonObject.Add('ItemDesc2_ENG', ItemDesc2_ENG);
-        //JsonObject.Add('ItemDescX', ItemDescX);
-        //JsonObject.Add('ItemEANPackQty', ItemEANPackQty);
         JsonObject.Add('ItemGTIN', Item.GTIN);
         JsonObject.Add('ItemPackQty', Item."AMC Pack Quantity");
         JsonObject.Add('EDim1PRODUKT', GetItemDimension(Item."No.", 'PRODUKT', 1));
@@ -82,6 +66,28 @@ codeunit 50013 "AMC NiceLabel Mgmt."
         JsonObject.Add('EDim2PRODUKT', GetItemDimension(Item."No.", 'PRODUKT', 2));
         JsonObject.Add('EDim2PRZEZNACZENIE', GetItemDimension(Item."No.", 'PRZEZNACZENIE', 2));
         JsonObject.Add('EDim2SKLAD', GetItemDimension(Item."No.", 'SKLAD', 2));
+        JsonObject.Add('EDim1ALERGENY', GetItemDimension(Item."No.", 'ALERGENY', 1));
+        JsonObject.Add('EDim1DOZOWANIE', GetItemDimension(Item."No.", 'DOZOWANIE', 1));
+        JsonObject.Add('EDim1INDEKS_HACCP', GetItemDimension(Item."No.", 'INDEKS_HACCP', 1));
+        JsonObject.Add('EDim1KOLOR', GetItemDimension(Item."No.", 'KOLOR', 1));
+        JsonObject.Add('EDim1NACL', GetItemDimension(Item."No.", 'NACL', 1));
+        JsonObject.Add('EDim1OPAKOWANIE', GetItemDimension(Item."No.", 'OPAKOWANIE', 1));
+        //JsonObject.Add('LineDescription', LineDescription);
+        //JsonObject.Add('LotExpDate', LotExpDate);
+        //JsonObject.Add('LotNo', LotNo);
+        //JsonObject.Add('QtyOnPallet', QtyOnPallet);
+        //JsonObject.Add('Uom', Uom);
+        //JsonObject.Add('UomFactor', UomFactor);
+        //JsonObject.Add('VariantCode', VariantCode);
+        //JsonObject.Add('VendorItemNo', VendorItemNo);
+        //JsonObject.Add('ItemShelfNo', ItemShelfNo);
+        //JsonObject.Add('ItemUom', ItemUom);
+        //JsonObject.Add('ExpDate', ExpDate);
+        //JsonObject.Add('ExpLotNo', ExpLotNo);
+        //JsonObject.Add('ItemDesc_ENG', ItemDesc_ENG);
+        //JsonObject.Add('ItemDesc2_ENG', ItemDesc2_ENG);
+        //JsonObject.Add('ItemDescX', ItemDescX);
+        //JsonObject.Add('ItemEANPackQty', ItemEANPackQty);
         //JsonObject.Add('BarCode', BarCode);
         //JsonObject.Add('BaseQty', BaseQty);
         //JsonObject.Add('Concatenate', Concatenate);
@@ -89,17 +95,11 @@ codeunit 50013 "AMC NiceLabel Mgmt."
         //JsonObject.Add('EANItemPackQty', EANItemPackQty);
         //JsonObject.Add('EanLotExpDate', EanLotExpDate);
         //JsonObject.Add('EANPalletQty', EANPalletQty);
-        JsonObject.Add('EDim1ALERGENY', GetItemDimension(Item."No.", 'ALERGENY', 1));
-        JsonObject.Add('EDim1DOZOWANIE', GetItemDimension(Item."No.", 'DOZOWANIE', 1));
-        JsonObject.Add('EDim1INDEKS_HACCP', GetItemDimension(Item."No.", 'INDEKS_HACCP', 1));
-        JsonObject.Add('EDim1KOLOR', GetItemDimension(Item."No.", 'KOLOR', 1));
-        JsonObject.Add('EDim1NACL', GetItemDimension(Item."No.", 'NACL', 1));
-        JsonObject.Add('EDim1OPAKOWANIE', GetItemDimension(Item."No.", 'OPAKOWANIE', 1));
         //JsonObject.Add('Ean2', Ean2);
         //JsonObject.Add('Ean6', Ean6);
         //JsonObject.Add('Masa', Masa);
         //JsonObject.Add('SKLAD', Sklad);
-        //Nice LabelJsonObject.Add('ProdDate', ProdDate);
+        //JsonObject.Add('ProdDate', ProdDate);
         JsonObject.WriteTo(JsonBody);
 
         Content.WriteFrom(JsonBody);
@@ -120,13 +120,13 @@ codeunit 50013 "AMC NiceLabel Mgmt."
 
     local procedure GetItemDimension(ItemNo: Code[20]; DimCode: Code[20]; Order: Integer): Text
     var
-        ItemDimension: Record "AMC Item Parameter";
+        ItemParameter: Record "AMC Item Parameter";
     begin
-        if ItemDimension.Get(ItemNo, DimCode) then
+        if ItemParameter.Get(ItemNo, DimCode) then
             if Order = 1 then
-                exit(ItemDimension."Text 1")
+                exit(ItemParameter."Text 1")
             else
-                exit(ItemDimension."Text 2");
+                exit(ItemParameter."Text 2");
 
         exit('');
     end;

@@ -7203,21 +7203,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Parameters - Control Dimension Code - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="Page 780240196 - Control 3141012904 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Dimension Text 1 field.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Parameters - Control Dimension Text 1 - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 780240196 - Control 3778709521 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Dimension Text 2 field.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Parameters - Control Dimension Text 2 - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 780240196 - Control 568743302 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Item No. field.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Parameters - Control Item No. - Property ToolTip</note>
-        </trans-unit>
         <trans-unit id="Page 3186503623 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Item Salesperson List</source>
           <note from="Developer" annotates="general" priority="2"></note>
