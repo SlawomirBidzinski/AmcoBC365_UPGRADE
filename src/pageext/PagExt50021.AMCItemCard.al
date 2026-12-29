@@ -598,8 +598,8 @@ pageextension 50021 "AMC Item Card" extends "Item Card"
             }
             group(AMCExtDimensions)
             {
-                Caption = 'Ustawienia Wymiarów Zapasów';
-                part(AMCExtDim; "AMC Ext. Dimensions")
+                Caption = 'Ustawienia Parametrów Zapasów';
+                part(AMCExtDim; "AMC Item Parameters")
                 {
                     ApplicationArea = All;
                     Caption = 'Ustawienia Wymiarów';

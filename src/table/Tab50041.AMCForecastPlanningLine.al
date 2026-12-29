@@ -55,7 +55,7 @@ table 50041 "AMC Forecast Planning Line"
             var
                 PrevForecEntry: Record "AMC Forecast Planning Line";
                 Item: Record Item;
-                ItemDimension: Record "AMC Item Dimension";
+                ItemDimension: Record "AMC Item Parameter";
             begin
                 if Item.GET("Item No.") then begin
                     "Item Description" := Item.Description;
@@ -64,15 +64,12 @@ table 50041 "AMC Forecast Planning Line"
 
                     ItemDimension.RESET();
                     ItemDimension.SETRANGE("Item No.", "Item No.");
-                    ItemDimension.SETRANGE("Dimension Code", 'ALERGENY');
+                    ItemDimension.SETRANGE("Parameter Code", 'ALERGENY');
                     if ItemDimension.FINDFIRST() then begin
                         DimValueTrans.RESET();
-                        DimValueTrans.SETRANGE("Dimension Code", 'ALERGENY');
-                        DimValueTrans.SETRANGE("Dimension Value Code", ItemDimension."Dimension Value Code");
-                        DimValueTrans.SETRANGE(Type, DimValueTrans.Type::ExtDimVal);
-                        DimValueTrans.SETRANGE("Language ID", 0);
+                        DimValueTrans.SETRANGE(Code, 'ALERGENY');
                         if DimValueTrans.FINDFIRST() then
-                            Alergeny := DimValueTrans."Printer Text 1";
+                            Alergeny := DimValueTrans."Text 1";
                     end;
 
                     if "Forecast Remarks" = '' then begin
@@ -382,7 +379,7 @@ table 50041 "AMC Forecast Planning Line"
     var
         SalesSetup: Record "Sales & Receivables Setup";
         ForecPlanning: Record "AMC Forecast Planning Line";
-        DimValueTrans: Record "AMC Dimension Value Transl.";
+        DimValueTrans: Record "AMC Parameter";
 
     procedure CalcForecast()
     begin

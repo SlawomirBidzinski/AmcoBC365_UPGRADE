@@ -120,13 +120,13 @@ codeunit 50013 "AMC NiceLabel Mgmt."
 
     local procedure GetItemDimension(ItemNo: Code[20]; DimCode: Code[20]; Order: Integer): Text
     var
-        ItemDimension: Record "AMC Item Dimension";
+        ItemDimension: Record "AMC Item Parameter";
     begin
         if ItemDimension.Get(ItemNo, DimCode) then
             if Order = 1 then
-                exit(ItemDimension."Dimension Text 1")
+                exit(ItemDimension."Text 1")
             else
-                exit(ItemDimension."Dimension Text 2");
+                exit(ItemDimension."Text 2");
 
         exit('');
     end;

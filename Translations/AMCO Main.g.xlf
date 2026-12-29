@@ -158,46 +158,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table AMC Default Bank Account - Field Customer Code - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Table 455260600 - Field 2623957639 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Dimension Code</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Dimension Value Transl. - Field Dimension Code - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 455260600 - Field 2277534386 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Dimension Value Code</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Dimension Value Transl. - Field Dimension Value Code - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 455260600 - Field 450009889 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Language ID</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Dimension Value Transl. - Field Language ID - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 455260600 - Field 696461927 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Language Name</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Dimension Value Transl. - Field Language Name - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 455260600 - Field 2961552353 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Name</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Dimension Value Transl. - Field Name - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 455260600 - Field 3509976806 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Printer Text</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Dimension Value Transl. - Field Printer Text 1 - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 455260600 - Field 1596886955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Tekst dla drukarki 2</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Dimension Value Transl. - Field Printer Text 2 - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 455260600 - Field 1878130204 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Type</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Dimension Value Transl. - Field Type - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Table 1098862898 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>AMC Forecast Planning Header</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1213,36 +1173,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Country of Origin - Field Item Code - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Table 1194590846 - Field 2623957639 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Dimension Code</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Dimension - Field Dimension Code - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 1194590846 - Field 3141012904 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Dimension Text 1</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Dimension - Field Dimension Text 1 - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 1194590846 - Field 3778709521 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Dimension Text 2</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Dimension - Field Dimension Text 2 - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 1194590846 - Field 121438842 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Dimension Text 3</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Dimension - Field Dimension Text 3 - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 1194590846 - Field 2277534386 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Dimension Value Code</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Dimension - Field Dimension Value Code - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 1194590846 - Field 568743302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Item No.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Dimension - Field Item No. - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Table 4203414247 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Item hierarchy</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1287,6 +1217,41 @@
           <source>Name</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Hierarchy - Field Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 368427021 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item Parameter</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Parameter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 368427021 - Field 568743302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Parameter - Field Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 368427021 - Field 450009889 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Language ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Parameter - Field Language ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 368427021 - Field 696461927 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Language Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Parameter - Field Language Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 368427021 - Field 69370800 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Parameter Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Parameter - Field Parameter Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 368427021 - Field 3835351336 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text 1</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Parameter - Field Text 1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 368427021 - Field 178080657 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text 2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Item Parameter - Field Text 2 - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 3195943443 - Field 2542713143 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Kod Kraju</source>
@@ -1772,6 +1737,21 @@
           <source>Użytkownik Aktualizujący BOM Prod.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table AMC Optimisation Line - Field User ID BOM Pr Update - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1071411794 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Parameter - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1071411794 - Field 3835351336 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text 1</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Parameter - Field Text 1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1071411794 - Field 178080657 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text 2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table AMC Parameter - Field Text 2 - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1288086224 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Misc. Article Information</source>
@@ -2993,51 +2973,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Customer Sales Statistics - Control Statistics - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 455260600 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Dimension Value Transl.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 455260600 - Control 2623957639 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Dimension Code field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Dimension Code - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 455260600 - Control 2277534386 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Dimension Value Code field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Dimension Value Code - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 455260600 - Control 450009889 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Language ID field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Language ID - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 455260600 - Control 696461927 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Language Name field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Language Name - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 455260600 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Name field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Name - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 455260600 - Control 3509976806 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Printer Text field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Printer Text 1 - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 455260600 - Control 1596886955 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Tekst dla drukarki 2 field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Printer Text 2 - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 455260600 - Control 1878130204 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Type field.</source>
-          <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Dimension Value Transl. - Control Type - Property ToolTip</note>
-        </trans-unit>
         <trans-unit id="Page 110372815 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Discount Corr. Inv. List</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -3742,41 +3677,6 @@
           <source>Specifies the delivery conditions of the related shipment, such as free on board (FOB).</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Discount Correction Inv. - Control Shipment Method Code - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 1310021349 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Ext. Dimensions</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Ext. Dimensions - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 1310021349 - Control 2623957639 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Dimension Code field.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Ext. Dimensions - Control Dimension Code - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 1310021349 - Control 3141012904 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Dimension Text 1 field.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Ext. Dimensions - Control Dimension Text 1 - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 1310021349 - Control 3778709521 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Dimension Text 2 field.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Ext. Dimensions - Control Dimension Text 2 - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 1310021349 - Control 121438842 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Dimension Text 3 field.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Ext. Dimensions - Control Dimension Text 3 - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 1310021349 - Control 2277534386 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Dimension Value Code field.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Ext. Dimensions - Control Dimension Value Code - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 1310021349 - Control 568743302 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Item No. field.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Ext. Dimensions - Control Item No. - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 220949398 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Production List</source>
@@ -7293,6 +7193,31 @@
           <note from="Developer" annotates="general" priority="2">%</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Material Subgroups - Control SubGroup Description - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="Page 780240196 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item Parameters</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Parameters - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 780240196 - Control 2623957639 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Dimension Code field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Parameters - Control Dimension Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 780240196 - Control 3141012904 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Dimension Text 1 field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Parameters - Control Dimension Text 1 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 780240196 - Control 3778709521 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Dimension Text 2 field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Parameters - Control Dimension Text 2 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 780240196 - Control 568743302 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Item No. field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Parameters - Control Item No. - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="Page 3186503623 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Item Salesperson List</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -7922,6 +7847,11 @@
           <source>Przypisz Kod Podgrupy Zapasów</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC New Item Generate - Action Generate - Method OnAction - NamedType Err2Lbl</note>
+        </trans-unit>
+        <trans-unit id="Page 3826126623 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Parameters</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page AMC Parameters - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2751668681 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Pay. Autor. Contr. Subpage</source>
@@ -9844,7 +9774,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Item Card - Control AMCCountryOriginList - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 1549928602 - Control 2528950199 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
-          <source>Ustawienia Wymiarów Zapasów</source>
+          <source>Ustawienia Parametrów Zapasów</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Item Card - Control AMCExtDimensions - Property Caption</note>
         </trans-unit>
