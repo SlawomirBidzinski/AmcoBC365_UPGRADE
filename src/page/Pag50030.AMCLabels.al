@@ -1,7 +1,7 @@
 page 50030 "AMC Labels"
 {
     ApplicationArea = All;
-    Caption = 'AMC Labels';
+    Caption = 'Labels';
     PageType = List;
     SourceTable = "AMC Label";
     UsageCategory = Administration;

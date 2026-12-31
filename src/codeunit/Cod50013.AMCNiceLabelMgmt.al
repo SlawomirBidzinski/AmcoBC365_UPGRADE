@@ -1,21 +1,14 @@
 codeunit 50013 "AMC NiceLabel Mgmt."
 {
-    procedure PrintItemLabel(ItemNo: Code[20]; Quantity: Integer)
-    var
-        Item: Record Item;
-        Label: Record "AMC Label";
+    procedure PrintPOLabel(ProdOrder: Record "Production Order")
     begin
-        Item.Get(ItemNo);
-        Item.TestField("AMC Item Label Code");
-        Label.Get(Item."AMC Item Label Code");
-        Label.TestField("Label File Path");
-
-        SendPrintRequest(Label, Quantity, Item);
+        
     end;
 
-    local procedure SendPrintRequest(Label: Record "AMC Label"; Qty: Decimal; Item: Record Item)
+    local procedure SendPrintRequest(Item: Record Item; Qty: Decimal; LineDesc: Text)
     var
         SalesSetup: Record "Sales & Receivables Setup";
+        Label: Record "AMC Label";
         Client: HttpClient;
         Content: HttpContent;
         ContentHeaders: HttpHeaders;
@@ -26,6 +19,9 @@ codeunit 50013 "AMC NiceLabel Mgmt."
         ResponseErrLbl: Label 'Failed to print label. Status: %1. Response: %2';
         ConnectionErrLbl: Label 'Could not connect to the NiceLabel integration service at %1. Details: %2';
     begin
+        Label.Get(Item."AMC Item Label Code");
+        Label.TestField("Label File Path");
+
         SalesSetup.Get();
         SalesSetup.TestField("AMC NiceLabel API Url");
         SalesSetup.TestField(SalesSetup."AMC NiceLabel Printer Name");
@@ -72,7 +68,7 @@ codeunit 50013 "AMC NiceLabel Mgmt."
         JsonObject.Add('EDim1KOLOR', GetItemDimension(Item."No.", 'KOLOR', 1));
         JsonObject.Add('EDim1NACL', GetItemDimension(Item."No.", 'NACL', 1));
         JsonObject.Add('EDim1OPAKOWANIE', GetItemDimension(Item."No.", 'OPAKOWANIE', 1));
-        //JsonObject.Add('LineDescription', LineDescription);
+        JsonObject.Add('LineDescription', LineDesc);
         //JsonObject.Add('LotExpDate', LotExpDate);
         //JsonObject.Add('LotNo', LotNo);
         //JsonObject.Add('QtyOnPallet', QtyOnPallet);

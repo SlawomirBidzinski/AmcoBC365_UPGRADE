@@ -82,7 +82,7 @@ tableextension 50085 "AMC Item Journal Line Ext." extends "Item Journal Line"
         field(50013; "AMC Prod. Order Line No."; Integer)
         {
             DataClassification = CustomerContent;
-            Caption = 'AMC Prod. Order Line No.';
+            Caption = 'Prod. Order Line No.';
         }
         field(50050; "AMC Production Line Qty Remain"; Decimal)
         {

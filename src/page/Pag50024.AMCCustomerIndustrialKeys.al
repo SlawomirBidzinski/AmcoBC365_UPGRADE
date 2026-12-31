@@ -1,7 +1,7 @@
 page 50024 "AMC Customer Industrial Keys"
 {
     ApplicationArea = All;
-    Caption = 'AMC Customer Industrial Keys';
+    Caption = 'Customer Industrial Keys';
     PageType = List;
     SourceTable = "AMC Customer Industrial Key";
     UsageCategory = Administration;

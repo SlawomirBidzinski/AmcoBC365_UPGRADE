@@ -159,7 +159,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table AMC Default Bank Account - Field Customer Code - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1098862898 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>AMC Forecast Planning Header</source>
+          <source>Forecast Planning Header</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table AMC Forecast Planning Header - Property Caption</note>
         </trans-unit>
@@ -2889,7 +2889,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Customer Delivery Address - Control Post Code - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 1085918168 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>AMC Customer Group</source>
+          <source>Customer Group</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Customer Group - Property Caption</note>
         </trans-unit>
@@ -2904,7 +2904,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Customer Group - Control Description - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 3275628956 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>AMC Customer Industrial Keys</source>
+          <source>Customer Industrial Keys</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Customer Industrial Keys - Property Caption</note>
         </trans-unit>
@@ -7649,7 +7649,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Item Statistics FactBox - Control SalesQty - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1630811470 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>AMC Labels</source>
+          <source>Labels</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Labels - Property Caption</note>
         </trans-unit>
@@ -8479,7 +8479,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Salesp. Territory Setup - Control Territory Name - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 252636404 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>AMC Segment Keys</source>
+          <source>Segment Keys</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page AMC Segment Keys - Property Caption</note>
         </trans-unit>
@@ -9158,6 +9158,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report AMC Posted Sales Invoice - ReportLayout AMCDefault - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Report 4158461072 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Print Prod. Order Nice Lbl</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report AMC Print Prod. Order Nice Lbl - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Report 2060010470 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Update Item Cost List</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -9194,7 +9199,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Report AMC Update Item Cost List - Control SetDateFrom - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 3467455680 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>AMC Whse. - Posted Shipment</source>
+          <source>Whse. - Posted Shipment</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report AMC Whse. - Posted Shipment - Property Caption</note>
         </trans-unit>
@@ -9764,7 +9769,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Item Card - Control AMCExtDimensions - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 1549928602 - Control 2269008482 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
-          <source>Ustawienia Wymiarów</source>
+          <source>Ustawienia Parametrów</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Item Card - Control AMCExtDim - Property Caption</note>
         </trans-unit>
@@ -10028,11 +10033,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Item Card - Control AMC Production Lot - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 4140873756 - Action 1756872827 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4178721393">
-          <source>Print Nice Label</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Item List - Action AMCPrintNiceLabel - Property Caption</note>
-        </trans-unit>
         <trans-unit id="PageExtension 1123802410 - Action 3884290074 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
           <source>Item Calculation</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -10104,7 +10104,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Order Proc. Role Center - Action AMCDicountInv1 - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 1123802410 - Action 1336913026 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>AMC Items</source>
+          <source>Items</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Order Proc. Role Center - Action DetailedItems - Property Caption</note>
         </trans-unit>
@@ -11469,7 +11469,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension AMC Inventory Setup - Field AMC AMC Pallete Item Code - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 1317779982 - Field 3083348147 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1180040559">
-          <source>AMC Salatrimy wsp kJ/g</source>
+          <source>Salatrimy wsp kJ/g</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension AMC Inventory Setup - Field AMC AMC Salatrimy wsp kJ/g - Property Caption</note>
         </trans-unit>
@@ -12634,7 +12634,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension AMC Item Journal Line Ext. - Field AMC Pack Unit of Measure - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 309468398 - Field 2749880545 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 346005766">
-          <source>AMC Prod. Order Line No.</source>
+          <source>Prod. Order Line No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension AMC Item Journal Line Ext. - Field AMC Prod. Order Line No. - Property Caption</note>
         </trans-unit>

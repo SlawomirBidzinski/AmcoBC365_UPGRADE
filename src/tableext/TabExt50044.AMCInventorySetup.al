@@ -133,7 +133,7 @@ tableextension 50044 "AMC Inventory Setup" extends "Inventory Setup"
         field(50022; "AMC AMC Salatrimy wsp kJ/g"; Decimal)
         {
             DataClassification = CustomerContent;
-            Caption = 'AMC Salatrimy wsp kJ/g';
+            Caption = 'Salatrimy wsp kJ/g';
         }
         field(50023; "AMC Salatrimy wsp kcal/g"; Decimal)
         {

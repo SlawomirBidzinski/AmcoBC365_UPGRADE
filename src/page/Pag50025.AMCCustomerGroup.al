@@ -1,7 +1,7 @@
 page 50025 "AMC Customer Group"
 {
     ApplicationArea = All;
-    Caption = 'AMC Customer Group';
+    Caption = 'Customer Group';
     PageType = List;
     SourceTable = "AMC Customer Group";
     UsageCategory = Administration;

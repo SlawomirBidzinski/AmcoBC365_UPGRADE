@@ -111,7 +111,7 @@ pageextension 50042 "AMC Order Proc. Role Center" extends "Order Processor Role 
             action(DetailedItems)
             {
                 ApplicationArea = Basic, Suite;
-                Caption = 'AMC Items';
+                Caption = 'Items';
                 Image = Item;
                 RunObject = Page "AMC Item List";
             }

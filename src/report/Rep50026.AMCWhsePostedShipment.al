@@ -1,7 +1,7 @@
 report 50026 "AMC Whse. - Posted Shipment"
 {
     ApplicationArea = All;
-    Caption = 'AMC Whse. - Posted Shipment';
+    Caption = 'Whse. - Posted Shipment';
     UsageCategory = ReportsAndAnalysis;
     DefaultLayout = RDLC;
     RDLCLayout = './src/report/layout/AMC Whse. Posted Shipment.rdl';

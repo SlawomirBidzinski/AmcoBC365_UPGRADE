@@ -602,7 +602,7 @@ pageextension 50021 "AMC Item Card" extends "Item Card"
                 part(AMCExtDim; "AMC Item Parameters")
                 {
                     ApplicationArea = All;
-                    Caption = 'Ustawienia Wymiarów';
+                    Caption = 'Ustawienia Parametrów';
                     SubPageLink = "Item No." = field("No.");
                 }
             }

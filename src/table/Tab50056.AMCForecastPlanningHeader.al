@@ -1,6 +1,6 @@
 table 50056 "AMC Forecast Planning Header"
 {
-    Caption = 'AMC Forecast Planning Header';
+    Caption = 'Forecast Planning Header';
     DataClassification = CustomerContent;
     LookupPageId = "AMC Forecast Planning List";
     DrillDownPageId = "AMC Forecast Planning List";

@@ -1,11 +1,11 @@
 page 50023 "AMC Segment Keys"
 {
     ApplicationArea = All;
-    Caption = 'AMC Segment Keys';
+    Caption = 'Segment Keys';
     PageType = List;
     SourceTable = "AMC Segment Key";
     UsageCategory = Administration;
-    
+
     layout
     {
         area(Content)
