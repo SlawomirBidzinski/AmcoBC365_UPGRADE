@@ -1,6 +1,6 @@
 tableextension 50029 "AMC Production Order" extends "Production Order"
 {
-    
+
     fields
     {
         field(50001; "AMC Forecast Planning Year"; Integer)
@@ -13,7 +13,7 @@ tableextension 50029 "AMC Production Order" extends "Production Order"
             Caption = 'Forecast Planning Week';
             DataClassification = CustomerContent;
         }
-        field(50003; "AMC Planning Creation User Id"; Code[20])
+        field(50003; "AMC Planning Creation User Id"; Code[50])
         {
             Caption = 'Planning Creation User Id';
             DataClassification = CustomerContent;
@@ -41,19 +41,19 @@ tableextension 50029 "AMC Production Order" extends "Production Order"
         field(50008; "AMC Line Quantity"; Integer)
         {
             FieldClass = FlowField;
-                      CalcFormula = count("Prod. Order Line" where (Status=field(Status),
-                                                          "Prod. Order No."=field("No.")));
+            CalcFormula = count("Prod. Order Line" where(Status = field(Status),
+                                                          "Prod. Order No." = field("No.")));
             Caption = 'Ilość wierszy';
             Editable = false;
-            
+
         }
         field(50009; "AMC For Test Item"; Boolean)
         {
             Caption = 'Na Próby';
             DataClassification = CustomerContent;
         }
-    
+
     }
-    
+
 
 }
