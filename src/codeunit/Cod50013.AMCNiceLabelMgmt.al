@@ -1,14 +1,61 @@
 codeunit 50013 "AMC NiceLabel Mgmt."
 {
     procedure PrintPOLabel(ProdOrder: Record "Production Order")
+    var
+        Item: Record Item;
+        ProdOrderLine: Record "Prod. Order Line";
+        ReservEntry: Record "Reservation Entry";
     begin
-        
+        if (ProdOrder."Source Type" <> ProdOrder."Source Type"::Item) or (ProdOrder."Source No." = '') then
+            exit;
+
+        Item.Get(ProdOrder."Source No.");
+
+        ProdOrderLine.Reset();
+        ProdOrderLine.SetRange("Prod. Order No.", ProdOrder."No.");
+        ProdOrderLine.SetRange("Item No.", ProdOrder."Source No.");
+        if ProdOrderLine.FindFirst() then begin
+            ReservEntry.Reset();
+            ReservEntry.SetRange("Item No.", ProdOrderLine."Item No.");
+            ReservEntry.SetRange("Source ID", ProdOrderLine."Prod. Order No.");
+            ReservEntry.SetRange("Source Prod. Order Line", ProdOrderLine."Line No.");
+            if not ReservEntry.FindFirst() then
+                ReservEntry.Init();
+
+            SendPrintRequest(Item,
+                             ProdOrder.Quantity,
+                             ProdOrder.Description,
+                             Format(ProdOrder."Creation Date"),
+                             ProdOrder."No.",
+                             Format(ReservEntry."Expiration Date"),
+                             ReservEntry."Lot No.",
+                             ProdOrderLine."Unit of Measure Code",
+                             ProdOrderLine."Variant Code");
+        end;
     end;
 
-    local procedure SendPrintRequest(Item: Record Item; Qty: Decimal; LineDesc: Text)
+    procedure PrintILELabel(ItemLedgEntry: Record "Item Ledger Entry")
+    var
+        Item: Record Item;
+    begin
+        Item.Get(ItemLedgEntry."Item No.");
+        SendPrintRequest(Item,
+                         ItemLedgEntry.Quantity,
+                         ItemLedgEntry.Description,
+                         Format(ItemLedgEntry."Posting Date"),
+                         ItemLedgEntry."Document No.",
+                         Format(ItemLedgEntry."Expiration Date"),
+                         ItemLedgEntry."Lot No.",
+                         ItemLedgEntry."Unit of Measure Code",
+                         ItemLedgEntry."Variant Code");
+    end;
+
+    local procedure SendPrintRequest(Item: Record Item; Qty: Decimal; LineDesc: Text; ProdDateTxt: Text; DocumentNo: Code[20];
+                                     LotExpDate: Text; LotNo: Code[20]; UoMCode: Code[20]; VariantCode: Code[20])
     var
         SalesSetup: Record "Sales & Receivables Setup";
         Label: Record "AMC Label";
+        ItemTranslation: Record "Item Translation";
         Client: HttpClient;
         Content: HttpContent;
         ContentHeaders: HttpHeaders;
@@ -25,6 +72,9 @@ codeunit 50013 "AMC NiceLabel Mgmt."
         SalesSetup.Get();
         SalesSetup.TestField("AMC NiceLabel API Url");
         SalesSetup.TestField(SalesSetup."AMC NiceLabel Printer Name");
+
+        if not ItemTranslation.Get(Item."No.", 'ENG') then
+            ItemTranslation.Init();
 
         if Qty <= 0 then
             Qty := 1;
@@ -69,33 +119,37 @@ codeunit 50013 "AMC NiceLabel Mgmt."
         JsonObject.Add('EDim1NACL', GetItemDimension(Item."No.", 'NACL', 1));
         JsonObject.Add('EDim1OPAKOWANIE', GetItemDimension(Item."No.", 'OPAKOWANIE', 1));
         JsonObject.Add('LineDescription', LineDesc);
-        //JsonObject.Add('LotExpDate', LotExpDate);
-        //JsonObject.Add('LotNo', LotNo);
-        //JsonObject.Add('QtyOnPallet', QtyOnPallet);
-        //JsonObject.Add('Uom', Uom);
+        JsonObject.Add('QtyOnPallet', Item."AMC Units per Palet");
+        JsonObject.Add('LotExpDate', LotExpDate);
+        JsonObject.Add('LotNo', LotNo);
+        JsonObject.Add('ExpLotNo', LotNo);
+        JsonObject.Add('EanLotExpDate', LotExpDate);
+        JsonObject.Add('Uom', UoMCode);
+        JsonObject.Add('ItemUom', Item."Base Unit of Measure");
+        JsonObject.Add('VariantCode', VariantCode);
+        JsonObject.Add('ExpDate', LotExpDate);
+        JsonObject.Add('ItemDescX', Item.Description);
+        JsonObject.Add('ItemDesc_ENG', ItemTranslation.Description);
+        JsonObject.Add('ItemDesc2_ENG', ItemTranslation."Description 2");
+        JsonObject.Add('ItemShelfNo', Item."Shelf No.");
+
+        if Item."AMC Units per Palet" <> 0 then
+            JsonObject.Add('EANPalletQty', Round(Qty / Item."AMC Units per Palet", 0, '>'));
+
         //JsonObject.Add('UomFactor', UomFactor);
-        //JsonObject.Add('VariantCode', VariantCode);
-        //JsonObject.Add('VendorItemNo', VendorItemNo);
-        //JsonObject.Add('ItemShelfNo', ItemShelfNo);
-        //JsonObject.Add('ItemUom', ItemUom);
-        //JsonObject.Add('ExpDate', ExpDate);
-        //JsonObject.Add('ExpLotNo', ExpLotNo);
-        //JsonObject.Add('ItemDesc_ENG', ItemDesc_ENG);
-        //JsonObject.Add('ItemDesc2_ENG', ItemDesc2_ENG);
-        //JsonObject.Add('ItemDescX', ItemDescX);
-        //JsonObject.Add('ItemEANPackQty', ItemEANPackQty);
         //JsonObject.Add('BarCode', BarCode);
-        //JsonObject.Add('BaseQty', BaseQty);
         //JsonObject.Add('Concatenate', Concatenate);
-        //JsonObject.Add('DocumentNo', DocumentNo);
-        //JsonObject.Add('EANItemPackQty', EANItemPackQty);
-        //JsonObject.Add('EanLotExpDate', EanLotExpDate);
-        //JsonObject.Add('EANPalletQty', EANPalletQty);
-        //JsonObject.Add('Ean2', Ean2);
-        //JsonObject.Add('Ean6', Ean6);
         //JsonObject.Add('Masa', Masa);
-        //JsonObject.Add('SKLAD', Sklad);
-        //JsonObject.Add('ProdDate', ProdDate);
+
+        JsonObject.Add('BaseQty', Item."AMC Qty per Unit");
+        JsonObject.Add('VendorItemNo', Item."Vendor Item No.");
+        JsonObject.Add('Ean2', Item.GTIN + LotExpDate + Format(Item."AMC Pack Quantity") + LotNo);
+        JsonObject.Add('Ean6', Item.GTIN + LotExpDate + LotNo);
+        JsonObject.Add('ItemEANPackQty', Item."AMC Pack Quantity");
+        JsonObject.Add('DocumentNo', DocumentNo);
+        JsonObject.Add('EANItemPackQty', Item."AMC Pack Quantity");
+        JsonObject.Add('SKLAD', GetItemDimension(Item."No.", 'SKLAD', 1) + GetItemDimension(Item."No.", 'SKLAD', 2));
+        JsonObject.Add('ProdDate', ProdDateTxt);
         JsonObject.WriteTo(JsonBody);
 
         Content.WriteFrom(JsonBody);

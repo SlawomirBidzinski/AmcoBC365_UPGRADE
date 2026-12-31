@@ -5,6 +5,16 @@ report 50011 "AMC Print Prod. Order Nice Lbl"
     {
         dataitem(ProductionOrder; "Production Order")
         {
+            DataItemTableView = sorting("No.", Status);
+            RequestFilterFields = "No.";
+
+            trigger OnAfterGetRecord()
+            var
+                NiceLabelMgmt: Codeunit "AMC NiceLabel Mgmt.";
+            begin
+                Clear(NiceLabelMgmt);
+                NiceLabelMgmt.PrintPOLabel(ProductionOrder);
+            end;
         }
     }
     requestpage
@@ -13,15 +23,9 @@ report 50011 "AMC Print Prod. Order Nice Lbl"
         {
             area(Content)
             {
-                group(GroupName)
+                group(Options)
                 {
                 }
-            }
-        }
-        actions
-        {
-            area(Processing)
-            {
             }
         }
     }
