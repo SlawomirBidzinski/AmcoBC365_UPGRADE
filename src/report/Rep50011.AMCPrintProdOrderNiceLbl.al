@@ -1,6 +1,8 @@
 report 50011 "AMC Print Prod. Order Nice Lbl"
 {
     Caption = 'Print Prod. Order Nice Lbl';
+    ApplicationArea = All;
+    ProcessingOnly = true;
     dataset
     {
         dataitem(ProductionOrder; "Production Order")

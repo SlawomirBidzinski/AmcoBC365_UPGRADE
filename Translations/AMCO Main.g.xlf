@@ -9158,6 +9158,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report AMC Posted Sales Invoice - ReportLayout AMCDefault - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Report 4136502623 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Print Item Ledg. Entry Nice Lbl</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report AMC Print ILE Nice Lbl - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Report 4158461072 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Print Prod. Order Nice Lbl</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -9432,6 +9437,11 @@
           <source> </source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Customer List - Control AMC Sales Resource All - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 150523620 - Action 569072090 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 40725609">
+          <source>Print Nice Label</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Finished Production Order - Action PrintNiceLabel - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 1317779982 - Control 2136413396 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1180040559">
           <source>Amco</source>
@@ -10033,6 +10043,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Item Card - Control AMC Production Lot - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="PageExtension 869486863 - Action 569072090 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3595318222">
+          <source>Print Nice Label</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Item Ledger Entries - Action PrintNiceLabel - Property Caption</note>
+        </trans-unit>
         <trans-unit id="PageExtension 1123802410 - Action 3884290074 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
           <source>Item Calculation</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -10307,6 +10322,11 @@
           <source>Waluta Zamówienia</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Purchase Return Order - Control AMC Waluta Zamówienia - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3751245385 - Action 569072090 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3698582500">
+          <source>Print Nice Label</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension AMC Released Production Order - Action PrintNiceLabel - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 947627379 - Control 16712031 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4145206282">
           <source>Item Setup - Samples</source>
